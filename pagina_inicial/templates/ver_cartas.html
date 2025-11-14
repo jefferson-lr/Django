@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Clash Cards</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: radial-gradient(circle at top, #1a1a1a, #000);
+            color: white;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .header-card {
+            background: linear-gradient(135deg, #ff0000, #b30000);
+            text-align: center;
+            border: none;
+            box-shadow: 0 0 25px rgba(255, 0, 0, 0.5);
+        }
+
+        .header-card h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            text-shadow: 2px 2px 5px #000;
+            margin: 20px 0;
+        }
+
+        .card {
+            background-color: #1c1c1c;
+            border: 1px solid #333;
+            color: #f5f5f5;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.4);
+        }
+
+        .carousel-inner img {
+            height: 400px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .carousel {
+            margin: 40px auto;
+            max-width: 900px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 0 25px rgba(255, 0, 0, 0.3);
+        }
+
+        .card-title {
+            color: #ff4040;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card header-card">
+        <div class="card-body">
+            <h1> Clash Cards </h1>
+        </div>
+    </div>
+
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://static0.gamerantimages.com/wordpress/wp-content/uploads/2025/02/clash-royale-evo-mega-knight-best-decks.jpg"
+                    class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.2OX60jKePwIJwLAgAnFOFQHaEK?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"
+                    class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://www.clashroyaledicas.com/wp-content/uploads/2024/05/evento-login-diario-evolucao-gigante-real-gratis-696x399.jpg"
+                    class="d-block w-100" alt="...">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Próximo</span>
+        </button>
+    </div>
+
+    <div class="container py-5">
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+            <div class="col">
+                <div class="card h-100">
+                    <img src="https://media1.tenor.com/m/BqiKBi0-E2MAAAAC/sneaky-golem.gif" class="card-img-top"
+                        alt="Golem">
+                    <div class="card-body">
+                        <h5 class="card-title">Golem Oculto</h5>
+                        <p class="card-text"> O Golem é uma tropa tanque lenta e de alto custo (8 Elixir) que ataca
+                            apenas construções e absorve muito dano. Ao ser destruído, ele explode e se divide em dois
+                            Golemitas, que continuam atacando construções e também explodem ao morrer, causando dano em
+                            área. Desbloqueado na Arena 10, ele é ideal para tankar o ataque inimigo e abrir caminho
+                            para tropas de suporte </p>
+                    </div>
+                    <a href="{% url 'ver_golem' %}" class="btn btn-danger mt-3">Ver mais</a>
+
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100">
+                    <img src="https://www.exitlag.com/blog/wp-content/uploads/2025/04/Clash-Royale-tier-list-2025_-top-card-rankings-and-evolution-strategies-revealed.webp"
+                        class="card-img-top" alt="Cavaleiro">
+                    <div class="card-body">
+                        <h5 class="card-title">Cavaleiro</h5>
+                        <p class="card-text">O Cavaleiro em Clash Royale é um lutador corpo a corpo de custo 3 de
+                            elixir, conhecido por ser um "tank" de baixo custo, "primo" do Bárbaro, e notável pelo seu
+                            bigode impressionante, que é o motivo de sua alcunha. É uma carta comum, desbloqueada no
+                            Campo de Treinamento, e é muito versátil, servindo bem na defesa e no ataque como um suporte
+                            ou distração para outras tropas. </p>
+                    </div>
+                    <button type="button" class="btn btn-danger mt-3">Ver mais</button>
+
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_Bu8zMlDIriuGYr_poQzRKV0dsnR6VJsl4Q&s"
+                        class="card-img-top" alt="Dragão bebe">
+                    <div class="card-body">
+                        <h5 class="card-title">Dragão bebe</h5>
+                        <p class="card-text">O Bebê Dragão em Clash Royale é uma tropa aérea épica que lança bolas de
+                            fogo com dano em área, sendo excelente para eliminar grupos de tropas pequenas e médias,
+                            como esqueletos e magos. Com custo de 4 de elixir, ele é fofo, mas faminto, focado em dar
+                            dano em área e é uma boa tropa aérea versátil para defesa e ataque.</p>
+                    </div>
+                    <button type="button" class="btn btn-danger mt-3">Ver mais</button>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <section>
+        <div>
+        <form action="{% url 'ver_cartas' %}" method="POST">{% csrf_token %}
+            <div class="form-floating mb-3">
+                <input type="text" class="form-control" name="carta" id="floatingInput" placeholder="Nome da carta">
+                <label for="floatingInput">Nome da carta</label>
+            </div>
+            <div class="form-floating">
+                <input type="text" class="form-control" name="descricao" id="floatingPassword" placeholder="Descrição">
+                <label for="floatingPassword">Descrição</label>
+            </div>
+
+                    <input type="submit" class="btn btn-danger mt-3" value="Adicionar">
+
+        </form>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
